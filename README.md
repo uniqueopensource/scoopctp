@@ -6,7 +6,6 @@
 
 [Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/scoopctp/issues)
 
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/scoopctp?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/scoopctp/stargazers)
 [![License](https://img.shields.io/badge/license-MIT%20or%20Apache%202.0-2EA44F)](LICENSE-MIT)
 
 </div>
